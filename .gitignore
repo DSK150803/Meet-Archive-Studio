@@ -1,0 +1,26 @@
+# Local settings and generated files
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+*.log
+*.tar.gz
+
+# Recordings and exported transcripts stay on your device
+*.webm
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.wav
+*-transcript.txt
+
+# Local editor and deployment state
+.openai/
+.sites-runtime/
+.sites-checkout/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
