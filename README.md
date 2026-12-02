@@ -18,13 +18,15 @@ Python 3 is required. If `py` is unavailable, use `python run_local.py`. You can
 
 Open the local site in Chrome or Edge. Screen capture and microphone access require a secure browser context; `localhost` and HTTPS are supported. Keep the site tab open until the recording is saved.
 
-## Put it on GitHub
+## GitHub repository
 
-This folder is already a local Git repository on the `main` branch. Create an empty **public** repository on GitHub without adding a README, `.gitignore`, or license. Then run these commands in this folder, replacing the example URL with your repository URL:
+The code is in the [Meet Archive Studio GitHub repository](https://github.com/DSK150803/Meet-Archive-Studio) on the `main` branch. To publish future code changes, run these commands in this folder:
 
 ```powershell
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-git push -u origin main
+git add .
+git status
+git commit -m "Update Meet Archive Studio"
+git push
 ```
 
 To host it on GitHub Pages, open the repository's **Settings → Pages**, choose **Deploy from a branch**, and select **main** and **/(root)**. GitHub Pages will serve this `index.html` over HTTPS. The website has no site password: anyone with its public URL can open and use the local recorder. Connecting a Google account is optional and only needed for Calendar and Meet API features.
