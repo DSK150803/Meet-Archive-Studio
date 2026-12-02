@@ -29,7 +29,7 @@ git commit -m "Update Meet Archive Studio"
 git push
 ```
 
-To host it on GitHub Pages, open the repository's **Settings → Pages**, choose **Deploy from a branch**, and select **main** and **/(root)**. GitHub Pages will serve this `index.html` over HTTPS. The website has no site password: anyone with its public URL can open and use the local recorder. Connecting a Google account is optional and only needed for Calendar and Meet API features.
+To host it on GitHub Pages with GitHub Free, first make the repository **public**. Then open **Settings → Pages**, choose **Deploy from a branch**, and select **main** and **/(root)**. GitHub Pages will serve this `index.html` over HTTPS. The website has no site password: anyone with its published URL can open and use the local recorder. Connecting a Google account is optional and only needed for Calendar and Meet API features.
 
 ## Google connection
 
@@ -37,7 +37,7 @@ The recorder and local library work without connecting Google. For Calendar and 
 
 1. Create a Google Cloud project and enable the Google Calendar API and Google Meet REST API.
 2. Configure the OAuth consent screen. Add your Gmail address as a test user while the app is in testing.
-3. Create an OAuth 2.0 **Web application** client ID. Add the exact origin shown on the site's **Google setup** page to **Authorized JavaScript origins**. For local testing, this is `http://localhost:8000`; for GitHub Pages, it is usually `https://YOUR-USERNAME.github.io`.
+3. Create an OAuth 2.0 **Web application** client ID. Add the exact origin shown on the site's **Google setup** page to **Authorized JavaScript origins**. For local testing, this is `http://localhost:8000`; for this repository's GitHub Pages site, it is `https://dsk150803.github.io`.
 4. Paste the client ID into the site's **Google setup** page and connect. The app requests `calendar.events.readonly`, `meetings.space.settings`, and `meetings.space.readonly` scopes.
 
 Do not commit a Google client secret or an OAuth access token. This website uses a public OAuth client ID entered in the browser; access tokens are held in memory. Google's native Meet recording and transcription require an eligible account and organizer permissions.
